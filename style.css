@@ -1,0 +1,209 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: Arial, fantasy;
+
+}
+
+body {
+
+    line-height: 1.7;
+
+    color: #333;
+
+}
+
+header {
+
+        body {
+
+      background-color: #f0f0f0; /* Hexadecimal color */
+
+    }
+
+    background: #222;
+      
+    color: #fff;
+
+    padding: 10px 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+header ul {
+
+    list-style: none;
+
+    display: flex;
+
+}
+
+header ul li {
+
+    margin-left: 20px;
+
+}
+
+header ul li a {
+
+    color: #fff;
+
+    text-decoration: fantasy;
+
+}
+
+.hero {
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+        body {
+
+      background-color: #f0f0f0; /* Hexadecimal color */
+
+    }
+
+    div {
+
+      background-color: rgb(255, 0, 0); /* RGB color */
+
+    }
+
+    p {
+
+      background-color: lightblue; /* Named color */
+
+    }
+
+}
+
+.hero h2 {
+
+    font-size: 2.5rem;
+
+}
+
+.hero button {
+
+    margin-top: 20px;
+
+    padding: 10px 20px;
+
+    background: #222;
+
+    color: #fff;
+
+    border: groove;
+
+    cursor: pointer;
+
+}
+
+section {
+
+    padding: 40px 20px;
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+.projects .project-card {
+
+    background: #fafafa;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ddd;
+
+}
+
+form input, form textarea {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin: 10px 0;
+
+   glow-border {
+
+  border: 3px solid #00f;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px #00f, 0 0 20px #00f;
+
+}
+
+}
+
+form button {
+
+    padding: 10px 20px;
+
+    background: #483D8B;
+
+    color: white;
+
+    border: none;
+
+    cursor: progress;
+
+}
+
+footer {
+
+    text-align: center;
+
+    padding: 15px;
+
+        body {
+
+      background-color: #f0f0f0; /* Hexadecimal color */
+
+    }
+
+    div {
+
+      background-color: rgb(255, 0, 0); /* RGB color */
+
+    }
+
+    p {
+
+      background-color: red; /* Named color */
+
+    }
+
+    color: #fff;
+
+    margin-top: 20px;
+
+}
+
+body {
+
+  background: linear-gradient(to bottom, #FF5733 10%, #3366FF 50%);
+
+  min-height: 100vh;
+
+  margin: 0;
+
+  padding: 0;
+
+}
